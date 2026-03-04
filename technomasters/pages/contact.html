@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Technomasters Limited</title>
+  <meta name="description" content="Contact Technomasters Limited — phone, email, WhatsApp, physical address, and RFQ enquiry form.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="breadcrumb"><span>Home</span><span class="sep">›</span><span class="cur">Contact Us</span></div>
+    <h1>Contact Us</h1>
+    <p>Get in touch to request a quote, submit an RFQ, or enquire about any of our supply categories. We respond within 4 hours.</p>
+  </div>
+</div>
+
+<div class="container">
+  <div class="contact-layout">
+
+    <!-- CONTACT INFO -->
+    <div>
+      <div class="section-label">Get In Touch</div>
+      <h2 class="section-title" style="font-size:1.8rem;">We're Ready to Supply</h2>
+
+      <div style="margin-top:2rem;">
+        <div class="cinfo-item">
+          <div class="cinfo-icon">📞</div>
+          <div class="cinfo-detail">
+            <h4>Phone & Mobile</h4>
+            <a href="tel:+254700000000">+254 700 000 000</a><br>
+            <a href="tel:+254722000000">+254 722 000 000</a>
+          </div>
+        </div>
+        <div class="cinfo-item">
+          <div class="cinfo-icon">✉️</div>
+          <div class="cinfo-detail">
+            <h4>Email Addresses</h4>
+            <a href="mailto:info@technomastersltd.co.ke">info@technomastersltd.co.ke</a><br>
+            <a href="mailto:tenders@technomastersltd.co.ke">tenders@technomastersltd.co.ke</a>
+          </div>
+        </div>
+        <div class="cinfo-item">
+          <div class="cinfo-icon">📍</div>
+          <div class="cinfo-detail">
+            <h4>Physical Address</h4>
+            <p>Technomasters Limited<br>Industrial Area, Off Lusaka Road<br>P.O. Box 00100 – Nairobi, Kenya</p>
+          </div>
+        </div>
+        <div class="cinfo-item">
+          <div class="cinfo-icon">🕐</div>
+          <div class="cinfo-detail">
+            <h4>Business Hours</h4>
+            <p>Monday – Friday: 8:00 AM – 5:30 PM<br>Saturday: 8:30 AM – 1:00 PM<br>Sunday & Public Holidays: Closed</p>
+          </div>
+        </div>
+      </div>
+
+      <a class="wa-btn" href="https://wa.me/254700000000" target="_blank">
+        <span style="font-size:1.2rem;">💬</span> Chat on WhatsApp
+      </a>
+
+      <!-- REPLACE THIS DIV WITH YOUR GOOGLE MAPS IFRAME -->
+      <div class="map-ph">
+        <span style="font-size:2rem;">🗺️</span>
+        <p>Google Maps Embed<br><small>Paste your &lt;iframe&gt; embed code here</small></p>
+      </div>
+      <!-- Example:
+      <iframe
+        src="https://www.google.com/maps/embed?pb=YOUR_EMBED_CODE"
+        width="100%" height="250" style="border:0;margin-top:2rem;" allowfullscreen loading="lazy">
+      </iframe>
+      -->
+    </div>
+
+    <!-- CONTACT FORM -->
+    <div class="cform">
+      <div class="cform-title">Send an RFQ or Enquiry</div>
+      <div class="cform-sub">Fill in your details below. Our team will respond within 4 business hours with a quotation or follow-up.</div>
+
+      <!-- To receive form submissions, sign up free at https://formspree.io
+           then replace YOUR_FORM_ID below -->
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+
+        <div class="frow">
+          <div class="fg">
+            <label for="fname">First Name *</label>
+            <input type="text" id="fname" name="first_name" placeholder="John" required>
+          </div>
+          <div class="fg">
+            <label for="lname">Last Name *</label>
+            <input type="text" id="lname" name="last_name" placeholder="Mwangi" required>
+          </div>
+        </div>
+
+        <div class="fg">
+          <label for="org">Organisation / Company *</label>
+          <input type="text" id="org" name="organisation" placeholder="Ministry of Works / ABC Contractors Ltd" required>
+        </div>
+
+        <div class="fg">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" placeholder="procurement@organisation.go.ke" required>
+        </div>
+
+        <div class="frow">
+          <div class="fg">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+254 7xx xxx xxx">
+          </div>
+          <div class="fg">
+            <label for="etype">Enquiry Type</label>
+            <select id="etype" name="enquiry_type">
+              <option>Request for Quotation (RFQ)</option>
+              <option>Tender / Pre-Qualification</option>
+              <option>General Enquiry</option>
+              <option>Partnership / Collaboration</option>
+              <option>Complaint / After-Sales</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="fg">
+          <label for="category">Supply Category</label>
+          <select id="category" name="supply_category">
+            <option>Select category...</option>
+            <option>Construction Materials</option>
+            <option>Hardware & Fasteners</option>
+            <option>Tools & Equipment</option>
+            <option>Electrical & Solar</option>
+            <option>Plumbing & Sanitary</option>
+            <option>Paints & Finishes</option>
+            <option>ICT Equipment</option>
+            <option>PPE & Safety</option>
+            <option>Office Supplies & Stationery</option>
+            <option>Multiple / Other</option>
+          </select>
+        </div>
+
+        <div class="fg">
+          <label for="message">Message / Specifications *</label>
+          <textarea id="message" name="message" placeholder="Describe what you need — item names, quantities, specifications, delivery location, and any other requirements. Attach your BQ or BoM separately if available." required></textarea>
+        </div>
+
+        <button type="submit" class="fsubmit">Submit Enquiry →</button>
+      </form>
+    </div>
+
+  </div>
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="../js/components.js"></script>
+</body>
+</html>
